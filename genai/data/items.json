@@ -1,0 +1,146 @@
+[
+  {
+    "id": "MLA123456789",
+    "title": "Samsung Galaxy A55 5G Dual SIM 256 GB awesome navy 8 GB RAM",
+    "description": "Galaxy A55 5G. Pantalla Super AMOLED 6.6\", cámara 50 MP con OIS, batería 5000 mAh, IP67. 256 GB / 8 GB RAM. Bueno para el día a día (fotos, redes, etc).",
+    "price": 439999,
+    "currency": "ARS",
+    "condition": "new",
+    "available_quantity": 143,
+    "sold_quantity": 2847,
+    "rating": {
+      "average": 4.8,
+      "count": 5124
+    },
+    "reviews_summary": "La gente destaca bastante la cámara y que la batería aguanta el día.",
+    "images": [
+      "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=800&q=80",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&q=80",
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&q=80"
+    ],
+    "payment_methods": [
+      {"id": "visa", "name": "Visa", "installments": 12, "interest_free": true},
+      {"id": "mastercard", "name": "Mastercard", "installments": 12, "interest_free": true},
+      {"id": "amex", "name": "American Express", "installments": 6, "interest_free": false},
+      {"id": "mercadopago", "name": "Mercado Pago", "installments": 12, "interest_free": true}
+    ],
+    "seller": {
+      "id": "SELLER001",
+      "nickname": "TECNOSTORE_OFICIAL",
+      "reputation_level": "5_green",
+      "transactions": 128450,
+      "permalink": "https://www.mercadolibre.com.ar",
+      "is_official_store": true,
+      "location": "Capital Federal, Argentina"
+    },
+    "attributes": [
+      {"id": "BRAND", "name": "Marca", "value": "Samsung"},
+      {"id": "MODEL", "name": "Modelo", "value": "Galaxy A55 5G"},
+      {"id": "INTERNAL_MEMORY", "name": "Memoria interna", "value": "256 GB"},
+      {"id": "RAM", "name": "Memoria RAM", "value": "8 GB"},
+      {"id": "COLOR", "name": "Color", "value": "Awesome Navy"},
+      {"id": "SCREEN", "name": "Tamaño de la pantalla", "value": "6.6\""}
+    ],
+    "shipping": {
+      "free_shipping": true,
+      "mode": "me2",
+      "estimated_delivery": "Llega mañana"
+    },
+    "category": "Celulares y Smartphones"
+  },
+  {
+    "id": "MLA987654321",
+    "title": "Apple AirPods Pro (2ª generación) con estuche MagSafe USB-C",
+    "description": "2da gen, ANC, audio espacial, estuche MagSafe USB-C. Hasta ~6 hs de audio. IPX4.",
+    "price": 329999,
+    "currency": "ARS",
+    "condition": "new",
+    "available_quantity": 56,
+    "sold_quantity": 9312,
+    "rating": {
+      "average": 4.9,
+      "count": 18402
+    },
+    "reviews_summary": "Suena bien y el noise cancelling se nota. El USB-C del estuche suma.",
+    "images": [
+      "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&q=80",
+      "https://images.unsplash.com/photo-1588423775001-3db5696c3c3a?w=800&q=80",
+      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=800&q=80"
+    ],
+    "payment_methods": [
+      {"id": "visa", "name": "Visa", "installments": 12, "interest_free": true},
+      {"id": "mastercard", "name": "Mastercard", "installments": 12, "interest_free": true},
+      {"id": "mercadopago", "name": "Mercado Pago", "installments": 12, "interest_free": true}
+    ],
+    "seller": {
+      "id": "SELLER002",
+      "nickname": "APPLE_RESELLER_AR",
+      "reputation_level": "5_green",
+      "transactions": 45210,
+      "permalink": "https://www.mercadolibre.com.ar",
+      "is_official_store": true,
+      "location": "Buenos Aires, Argentina"
+    },
+    "attributes": [
+      {"id": "BRAND", "name": "Marca", "value": "Apple"},
+      {"id": "MODEL", "name": "Modelo", "value": "AirPods Pro 2"},
+      {"id": "CONNECTIVITY", "name": "Conectividad", "value": "Bluetooth"},
+      {"id": "COLOR", "name": "Color", "value": "Blanco"}
+    ],
+    "shipping": {
+      "free_shipping": true,
+      "mode": "me2",
+      "estimated_delivery": "Llega el lunes"
+    },
+    "category": "Auriculares"
+  },
+  {
+    "id": "MLA555666777",
+    "title": "Notebook Lenovo IdeaPad Slim 3 Ryzen 5 16GB 512GB SSD 15.6\"",
+    "description": "IdeaPad Slim 3, Ryzen 5, 16GB RAM, SSD 512GB, pantalla 15.6\" FHD. Sirve bien para laburo / facu. No es gaming heavy.",
+    "price": 899999,
+    "currency": "ARS",
+    "condition": "new",
+    "available_quantity": 22,
+    "sold_quantity": 641,
+    "rating": {
+      "average": 4.6,
+      "count": 892
+    },
+    "reviews_summary": "Rinde bien para office y zoom. La batería llega a una jornada tranquila.",
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+      "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800&q=80",
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80"
+    ],
+    "payment_methods": [
+      {"id": "visa", "name": "Visa", "installments": 18, "interest_free": true},
+      {"id": "mastercard", "name": "Mastercard", "installments": 18, "interest_free": true},
+      {"id": "amex", "name": "American Express", "installments": 9, "interest_free": false},
+      {"id": "mercadopago", "name": "Mercado Pago", "installments": 12, "interest_free": true}
+    ],
+    "seller": {
+      "id": "SELLER003",
+      "nickname": "COMPUWORLD",
+      "reputation_level": "4_light_green",
+      "transactions": 8934,
+      "permalink": "https://www.mercadolibre.com.ar",
+      "is_official_store": false,
+      "location": "Córdoba, Argentina"
+    },
+    "attributes": [
+      {"id": "BRAND", "name": "Marca", "value": "Lenovo"},
+      {"id": "PROCESSOR", "name": "Procesador", "value": "AMD Ryzen 5"},
+      {"id": "RAM", "name": "Memoria RAM", "value": "16 GB"},
+      {"id": "STORAGE", "name": "Disco rígido", "value": "512 GB SSD"},
+      {"id": "SCREEN", "name": "Tamaño de la pantalla", "value": "15.6\""}
+    ],
+    "shipping": {
+      "free_shipping": true,
+      "mode": "me2",
+      "estimated_delivery": "Llega en 48 hs"
+    },
+    "category": "Notebooks"
+  }
+]
